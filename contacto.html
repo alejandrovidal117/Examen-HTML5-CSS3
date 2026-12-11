@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto_TecnoFix</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Tecno<span>Fix</span></a>
+    <p>Revivimos tu tecnologia</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html" class="activo">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <h1>Contactanos</h1>
+
+    <div class="contacto">
+
+      <aside class="datos">
+        <h2>Datos del taller</h2>
+        <address>
+          Calle 5 # 10-20, Popayan<br>
+          <a href="tel:+573160961386">320 722 5099</a><br>
+          <a href="mailto:contacto@tecnofix.com">contacto@tecnofix.com</a>
+        </address>
+        <p>Horario: lunes a sabado de 8:00 am a 6:00 pm</p>
+      </aside>
+
+      <section class="formulario">
+        <h2>Solicita un servicio</h2>
+        <form action="contacto.html" method="get">
+
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="correo" required>
+          </div>
+
+          <div class="campo">
+            <label for="celular">Celular</label>
+            <input type="tel" id="celular" name="celular" pattern="3[0-9]{9}" placeholder="314556937" required>
+          </div>
+
+          <div class="campo">
+            <label for="servicio">Servicio</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">Selecciona un servicio</option>
+              <option value="formateo">Formateo e instalacion</option>
+              <option value="mantenimiento">Mantenimiento preventivo</option>
+              <option value="pantalla">Cambio de pantalla</option>
+              <option value="bateria">Cambio de bateria</option>
+              <option value="ssd">Cambio de disco SSD</option>
+              <option value="virus">Limpieza de virus</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="descripcion">Descripcion del problema</label>
+            <textarea id="descripcion" name="descripcion" rows="5" required></textarea>
+          </div>
+
+          <div class="botones">
+            <button type="submit" class="btn btn-acento">Enviar</button>
+            <button type="reset" class="btn">Limpiar</button>
+          </div>
+
+        </form>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TecnoFix. Todos los derechos reservados.</p>
+    <address>
+      Calle 5 # 10-20, Popayan -
+      <a href="tel:+573160961386">320 722 5099</a> -
+      <a href="mailto:contacto@tecnofix.com">contacto@tecnofix.com</a>
+    </address>
+  </footer>
+
+</body>
+</html>
